@@ -1,0 +1,100 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    margin: 20px;
+    background: linear-gradient(135deg,#74ebd5,#ACB6E5);
+    color: #333;
+}
+
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    color: #fff;
+    text-shadow: 2px 2px #555;
+}
+
+#setup input, #setup button, #player-info button {
+    margin: 5px;
+    padding: 8px 12px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+}
+
+#setup button, #player-info button {
+    background-color: #4CAF50;
+    color: #fff;
+    transition: 0.3s;
+}
+
+#setup button:hover, #player-info button:hover {
+    background-color: #45a049;
+}
+
+table {
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+
+td {
+    width: 60px;
+    height: 60px;
+    border: 2px solid #333;
+    font-size: 28px;
+    font-weight: bold;
+    text-align: center;
+    vertical-align: middle;
+    cursor: pointer;
+    position: relative;
+    background-color: #fff;
+    transition: 0.3s;
+}
+
+td:hover {
+    background-color: #f0f0f0;
+}
+
+.letter-buttons {
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.letter-buttons button {
+    font-size: 16px;
+    padding: 2px 6px;
+    border-radius: 4px;
+    border: 1px solid #333;
+    background-color: #eee;
+    cursor: pointer;
+}
+
+.letter-buttons button:hover {
+    background-color: #ddd;
+}
+#player-info { display: none; margin-top: 20px; }
+table { border-collapse: collapse; margin-top: 20px; }
+td { width: 50px; height: 50px; border: 1px solid #000; text-align: center; vertical-align: middle; font-size: 24px; cursor: pointer; position: relative; }
+.letter-buttons button { margin: 2px; }
+
+/* Highlight SOS sequence */
+td.highlight {
+    font-weight: bold;
+}
+
+/* Line over SOS sequence */
+td.highlight::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background-color: currentColor; /* same as text color */
+    transform: rotate(0deg); /* default horizontal line */
+}
